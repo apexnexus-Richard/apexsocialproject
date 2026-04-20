@@ -1,0 +1,10 @@
+.tools/
+**/node_modules/
+**/.next/
+**/.expo/
+**/dist/
+**/build/
+*.log
+**/.env
+**/.env.*
+!**/.env.example

@@ -1,0 +1,16 @@
+{
+  "name": "rivv",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:api": "npm --prefix apps/api run dev",
+    "start:api": "npm --prefix apps/api run start",
+    "typecheck:api": "npm --prefix apps/api run typecheck",
+    "test:api": "npm --prefix apps/api run test",
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "lint:web": "npm --prefix apps/web run lint",
+    "dev:mobile": "npm --prefix apps/mobile run start",
+    "typecheck:mobile": "cd apps/mobile && npx tsc --noEmit -p ."
+  }
+}
